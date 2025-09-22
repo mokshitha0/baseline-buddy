@@ -1,0 +1,1670 @@
+[
+  {
+    "name": "<a>",
+    "description": "The <a> element creates a hyperlink to any resource that's accessible via a URL, such as web pages, files, email addresses, or locations within the same page.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-a-element",
+    "status": "high"
+  },
+  {
+    "name": "<abbr>",
+    "description": "The <abbr> HTML element represents an abbreviation or acronym.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-abbr-element",
+    "status": "high"
+  },
+  {
+    "name": "Abortable fetch",
+    "description": "If you construct a fetch request with an AbortSignal, you can cancel the request.",
+    "spec": "https://fetch.spec.whatwg.org/#ref-for-dom-request-signal%E2%91%A1",
+    "status": "high"
+  },
+  {
+    "name": "AbortController and AbortSignal",
+    "description": "The AbortController and AbortSignal APIs allow you to cancel an ongoing operation, such as a fetch() request.",
+    "spec": "https://dom.spec.whatwg.org/#aborting-ongoing-activities",
+    "status": "high"
+  },
+  {
+    "name": "<address>",
+    "description": "The <address> element represents contact information for a person or people, or for an organization.",
+    "spec": "https://html.spec.whatwg.org/multipage/sections.html#the-address-element",
+    "status": "high"
+  },
+  {
+    "name": "appearance",
+    "description": "The appearance CSS property controls the appearance of form controls. Using appearance: none disables any default native appearance and allows the elements to be styled with CSS.",
+    "spec": "https://drafts.csswg.org/css-ui-4/#appearance-switching",
+    "status": "high"
+  },
+  {
+    "name": "Array (initial support)",
+    "description": "Arrays are ordered lists of JavaScript values.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array-objects",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array-constructor",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.concat",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.join",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-properties-of-array-instances-length",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.pop",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.push",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.reverse",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.shift",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.slice",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.sort",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.tolocalestring",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.tostring",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.unshift",
+      "https://tc39.es/ecma262/multipage/ecmascript-language-expressions.html#sec-array-initializer"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Array at()",
+    "description": "The at() method of arrays and typed arrays returns the item at an index, including negative indices for getting items relative to the end of an array. Also known as the relative indexing method.",
+    "spec": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.at",
+    "status": "high"
+  },
+  {
+    "name": "Array copyWithin()",
+    "description": "The copyWithin() method of arrays and typed arrays shifts or copies items of an array to another index of the array without changing its length.",
+    "spec": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.copywithin",
+    "status": "high"
+  },
+  {
+    "name": "Array fill()",
+    "description": "The fill() method of arrays and typed arrays sets all or some items of an array to a given a value.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.fill",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.fill"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Array find() and findIndex()",
+    "description": "The find() and findIndex() methods of arrays and typed arrays search an array for the first item that satisfies a test function.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.find",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.findindex",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.find",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.findindex"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Array flat() and flatMap()",
+    "description": "The flat() and flatMap() methods for arrays creates a new array such that each nested array item is concatenated into it.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.flat",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.flatmap"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Array.from()",
+    "description": "The Array.from() and typed array .from() static methods copy items from an iterable or array-like object to make a new array.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.from",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.of"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Array includes()",
+    "description": "The includes() method of arrays and typed arrays returns whether a given value appears in the array.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.includes",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.includes"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Array.isArray()",
+    "description": "The Array.isArray() static method checks whether a value is an array.",
+    "spec": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.isarray",
+    "status": "high"
+  },
+  {
+    "name": "Array iteration methods",
+    "description": "Array iteration methods",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.every",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.filter",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.foreach",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.indexof",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.lastindexof",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.map",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.reduce",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.reduceright",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.some"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Array iterators",
+    "description": "Arrays are iterable with the for…of statement and enumerable with the methods entries(), keys(), and values().",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype-@@iterator",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.entries",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.keys",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.values"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Array.of()",
+    "description": "The Array.of() and typed array .of() static methods create new arrays from the values of any number of arguments.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.of",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.of"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Array splice()",
+    "description": "The array splice() method changes an array in-place. You can use it to delete items, overwrite items, or insert items, starting from an index.",
+    "spec": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.splice",
+    "status": "high"
+  },
+  {
+    "name": "<article>",
+    "description": "The <article> element represents self-contained content, which is intended to be independently distributable or reusable, such as a comment, a blog post, or news article.",
+    "spec": "https://html.spec.whatwg.org/multipage/sections.html#the-article-element",
+    "status": "high"
+  },
+  {
+    "name": "<aside>",
+    "description": "The <aside> element represents a portion of a document whose content is only indirectly related to the document's main content.",
+    "spec": "https://html.spec.whatwg.org/multipage/sections.html#the-aside-element",
+    "status": "high"
+  },
+  {
+    "name": "aspect-ratio",
+    "description": "The aspect-ratio CSS property controls the width-to-height ratio of elements. For <img> and <video> elements, the width and height attributes used together with height: auto control the aspect ratio while the image/video is loading.",
+    "spec": "https://drafts.csswg.org/css-sizing-4/#aspect-ratio",
+    "status": "high"
+  },
+  {
+    "name": "Async functions",
+    "description": "The async and await keywords allow you to use the asynchronous, promise-based behavior of a function without using promise chains.",
+    "spec": "https://tc39.es/ecma262/multipage/ecmascript-language-functions-and-classes.html#sec-async-function-definitions",
+    "status": "high"
+  },
+  {
+    "name": "Async generators",
+    "description": "Async generator functions (async function*) create iterators that return multiple promises, one after another, on-demand.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-asyncgeneratorfunction-objects",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-asyncgenerator-objects"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "<audio>",
+    "description": "The <audio> element plays sound such as audio effects or music, optionally with controls provided by the browser.",
+    "spec": "https://html.spec.whatwg.org/multipage/media.html#audio",
+    "status": "high"
+  },
+  {
+    "name": "AudioWorklet",
+    "description": "The AudioWorklet API runs module code in a separate thread, specifically for non-blocking, low latency audio processing.",
+    "spec": "https://webaudio.github.io/web-audio-api/#AudioWorklet",
+    "status": "high"
+  },
+  {
+    "name": "Autofocus",
+    "description": "The autofocus HTML attribute gives focus to an element on page load.",
+    "spec": "https://html.spec.whatwg.org/multipage/interaction.html#the-autofocus-attribute",
+    "status": "high"
+  },
+  {
+    "name": "Autonomous custom elements",
+    "description": "Autonomous custom elements are HTML elements with a hyphenated tag name (like <example-element>) that have behaviors you define.",
+    "spec": "https://html.spec.whatwg.org/multipage/custom-elements.html#autonomous-custom-element",
+    "status": "high"
+  },
+  {
+    "name": "<b>",
+    "description": "The <b> HTML element draws reader's attention to text, styling text as bold by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-b-element",
+    "status": "high"
+  },
+  {
+    "name": "background-clip",
+    "description": "The background-clip CSS property sets the extent of the background: the padding box, the content box, or the default border box.",
+    "spec": "https://drafts.csswg.org/css-backgrounds-3/#background-clip",
+    "status": "high"
+  },
+  {
+    "name": "<base>",
+    "description": "The <base> element sets the base URL (the URL that relative URLs are relative to) for all relative URLs in the document.",
+    "spec": "https://html.spec.whatwg.org/multipage/semantics.html#the-base-element",
+    "status": "high"
+  },
+  {
+    "name": "<bdi>",
+    "description": "The <bdi> element isolates text that may have a different text direction from its surrounding text. This prevents the browser's bidirectional text algorithm from affecting or being affected by the direction of the surrounding text.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-bdi-element",
+    "status": "high"
+  },
+  {
+    "name": "<bdo>",
+    "description": "The <bdo> element overrides the directionality of text, so that the text within is rendered in a different direction than the surrounding text.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-bdo-element",
+    "status": "high"
+  },
+  {
+    "name": "BigInt",
+    "description": "The BigInt JavaScript type represents integers of any size, including integers too large for the primitive Number type.",
+    "spec": "https://tc39.es/ecma262/multipage/numbers-and-dates.html#sec-bigint-objects",
+    "status": "high"
+  },
+  {
+    "name": "<blockquote>",
+    "description": "The <blockquote> element represents an extended quotation, styling contents as an indented block by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/grouping-content.html#the-blockquote-element",
+    "status": "high"
+  },
+  {
+    "name": "<body>",
+    "description": "The <body> element represents the content of an HTML document.",
+    "spec": "https://html.spec.whatwg.org/multipage/sections.html#the-body-element",
+    "status": "high"
+  },
+  {
+    "name": "Border images",
+    "description": "The border-image CSS property draws an image around an element.",
+    "spec": "https://drafts.csswg.org/css-backgrounds-3/#border-images",
+    "status": "high"
+  },
+  {
+    "name": "<br>",
+    "description": "The <br> element produces line breaks in text.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-br-element",
+    "status": "high"
+  },
+  {
+    "name": "BroadcastChannel",
+    "description": "The BroadcastChannel API allows you to send messages between same-origin browsing contexts, such as between the same page loaded in multiple tabs.",
+    "spec": "https://html.spec.whatwg.org/multipage/web-messaging.html#broadcasting-to-other-browsing-contexts",
+    "status": "high"
+  },
+  {
+    "name": "<button>",
+    "description": "The <button> element is an interactive element activated by a user gesture that performs an action such as submitting a form, or opening a dialog.",
+    "spec": "https://html.spec.whatwg.org/multipage/form-elements.html#the-button-element",
+    "status": "high"
+  },
+  {
+    "name": "calc()",
+    "description": "The calc() CSS function computes mathematical expressions such a calc(100%/3 - 1em).",
+    "spec": "https://drafts.csswg.org/css-values-3/#calc-notation",
+    "status": "high"
+  },
+  {
+    "name": "<canvas>",
+    "description": "The <canvas> HTML element is a space to draw graphics in, using the 2D canvas API, WebGL, or WebGPU.",
+    "spec": "https://html.spec.whatwg.org/multipage/canvas.html#canvas",
+    "status": "high"
+  },
+  {
+    "name": "2D canvas",
+    "description": "The CanvasRenderingContext2D API is the \"2d\" rendering context for the <canvas> element. It represents a flat, two-dimensional space for drawing graphics and animations.",
+    "spec": "https://html.spec.whatwg.org/multipage/canvas.html#2dcontext",
+    "status": "high"
+  },
+  {
+    "name": "caret-color",
+    "description": "The caret-color CSS property sets the color of the text insertion pointer in a text input.",
+    "spec": "https://drafts.csswg.org/css-ui-4/#insertion-caret",
+    "status": "high"
+  },
+  {
+    "name": "Cascade layers",
+    "description": "The @layer CSS at-rule avoids specificity conflicts by providing priority levels for different groups of CSS rules, such as low-priority styles like resets, and high-priority styles like UI components.",
+    "spec": "https://drafts.csswg.org/css-cascade-5/#layering",
+    "status": "high"
+  },
+  {
+    "name": "<cite>",
+    "description": "The <cite> element represents the title of a quoted, referenced, or mentioned creative work, such as a film or book.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-cite-element",
+    "status": "high"
+  },
+  {
+    "name": "Classes",
+    "description": "Classes are an object-oriented syntax for JavaScript prototypes.",
+    "spec": "https://tc39.es/ecma262/multipage/ecmascript-language-functions-and-classes.html#sec-class-definitions",
+    "status": "high"
+  },
+  {
+    "name": "clip-path",
+    "description": "The clip-path CSS property and SVG attribute set the visible area of an element. Everything outside the area will be hidden.",
+    "spec": "https://drafts.fxtf.org/css-masking-1/#the-clip-path",
+    "status": "high"
+  },
+  {
+    "name": "Clipboard events",
+    "description": "The \"copy\", \"cut\", and \"paste\" events fire on elements when the user starts an action with the clipboard.",
+    "spec": "https://w3c.github.io/clipboard-apis/#clipboard-event-interfaces",
+    "status": "high"
+  },
+  {
+    "name": "<code>",
+    "description": "The <code> element displays its contents as a fragment of computer code.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-code-element",
+    "status": "high"
+  },
+  {
+    "name": "color-scheme",
+    "description": "The color-scheme CSS property sets which color schemes (light or dark) an element uses and may prevent automatic dark mode adjustments by the browser.",
+    "spec": "https://drafts.csswg.org/css-color-adjust-1/#color-scheme-prop",
+    "status": "high"
+  },
+  {
+    "name": "Conic gradients",
+    "description": "The conic-gradient() and repeating-conic-gradient() CSS functions create backgrounds that progress between two or more colors around a center point.",
+    "spec": "https://drafts.csswg.org/css-images-4/#conic-gradients",
+    "status": "high"
+  },
+  {
+    "name": "Constraint validation API",
+    "description": "Methods that validate form controls before submission, such as checkValidity(), reportValidity() and setCustomValidity().",
+    "spec": "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#the-constraint-validation-api",
+    "status": "high"
+  },
+  {
+    "name": "Layout containment",
+    "description": "The contain: layout CSS declaration isolates the inside of an element such that it cannot affect the layout of the rest of the page or be affected by the rest of the page. This permits the browser to avoid slower layout calculations.",
+    "spec": "https://drafts.csswg.org/css-contain-2/#containment-layout",
+    "status": "high"
+  },
+  {
+    "name": "Paint containment",
+    "description": "The contain: paint CSS declaration prevents an element's descendants from being drawn outside the boundaries of the containing element, with any overflow clipped. This permits the browser to avoid slower painting calculations.",
+    "spec": "https://drafts.csswg.org/css-contain-2/#containment-paint",
+    "status": "high"
+  },
+  {
+    "name": "Size containment",
+    "description": "The contain: size CSS declaration sets an element's dimensions exclusively by its height and width properties, ignoring its contents and descendants. This permits the browser to avoid slower layout calculations.",
+    "spec": "https://drafts.csswg.org/css-contain-2/#containment-size",
+    "status": "high"
+  },
+  {
+    "name": "Credential management",
+    "description": "The navigator.credentials API provides generic storage for authentication credentials. Other credential APIs represent specific kinds of credentials, such as password or public key credentials, that the credential management API stores.",
+    "spec": "https://w3c.github.io/webappsec-credential-management/",
+    "status": "high"
+  },
+  {
+    "name": "currentColor",
+    "description": "The currentColor CSS value allows you to reuse an element's computed text color for other properties.",
+    "spec": "https://drafts.csswg.org/css-color-3/#currentcolor",
+    "status": "high"
+  },
+  {
+    "name": "Custom properties",
+    "description": "Custom properties are CSS properties prefixed with -- that set values you can reuse with the var() function. For example, you can set a --key-color property to reuse as border-color: var(--key-color). Also known as CSS variables.",
+    "spec": "https://drafts.csswg.org/css-variables-1/",
+    "status": "high"
+  },
+  {
+    "name": "<data>",
+    "description": "The <data> element links a given piece of content with a machine-readable translation.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-data-element",
+    "status": "high"
+  },
+  {
+    "name": "Date",
+    "description": "The Date object represents a single moment in time.",
+    "spec": "https://tc39.es/ecma262/multipage/numbers-and-dates.html#sec-date-objects",
+    "status": "high"
+  },
+  {
+    "name": ":default",
+    "description": "The :default CSS pseudo-class matches the default element in a group of related form controls, such as checkboxes and radio buttons with the checked attribute.",
+    "spec": "https://drafts.csswg.org/selectors-4/#the-default-pseudo",
+    "status": "high"
+  },
+  {
+    "name": "<del>",
+    "description": "The <del> element element represents a range of text that has been deleted from a document, styling text as strikethrough by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/edits.html#the-del-element",
+    "status": "high"
+  },
+  {
+    "name": "<details>",
+    "description": "The <details> element is a disclosure widget which can be expanded to reveal additional content. When closed, only the nested <summary> element is visible.",
+    "spec": "https://html.spec.whatwg.org/multipage/interactive-elements.html#the-details-element",
+    "status": "high"
+  },
+  {
+    "name": "<dfn>",
+    "description": "The <dfn> element marks a term to be defined, styling text as italic by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-dfn-element",
+    "status": "high"
+  },
+  {
+    "name": "<dialog>",
+    "description": "The <dialog> HTML element represents a modal or non-modal dialog box, such as a confirmation prompt or a subwindow used to enter data.",
+    "spec": "https://html.spec.whatwg.org/multipage/interactive-elements.html#the-dialog-element",
+    "status": "high"
+  },
+  {
+    "name": "<div>",
+    "description": "The <div> HTML element is the generic container for content.",
+    "spec": "https://html.spec.whatwg.org/multipage/grouping-content.html#the-div-element",
+    "status": "high"
+  },
+  {
+    "name": "<em>",
+    "description": "The <em> HTML element emphasizes or stresses the content, styling text as italic by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-em-element",
+    "status": "high"
+  },
+  {
+    "name": "<embed>",
+    "description": "The <embed> element represents an external resource such as a PDF or SVG document. It was historically used for plugins such as Shockwave Flash.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-embed-element",
+      "https://html.spec.whatwg.org/multipage/obsolete.html#noembed"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Fetch",
+    "description": "The fetch() method makes asynchronous HTTP requests.",
+    "spec": "https://fetch.spec.whatwg.org/",
+    "status": "high"
+  },
+  {
+    "name": "<fieldset> and <legend>",
+    "description": "The <fieldset> and <legend> elements group several form control elements within a web form.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/form-elements.html#the-fieldset-element",
+      "https://html.spec.whatwg.org/multipage/form-elements.html#the-legend-element"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "<figure> and <figcaption>",
+    "description": "The <figure> and <figcaption> HTML elements represent an illustration, diagram, text, or other self-contained reference content, with an optional caption.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/grouping-content.html#the-figure-element",
+      "https://html.spec.whatwg.org/multipage/grouping-content.html#the-figcaption-element"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Flexbox",
+    "description": "Flexbox is a one-dimensional layout system, which places content either horizontally or vertically, with optional wrapping.",
+    "spec": "https://drafts.csswg.org/css-flexbox-1/",
+    "status": "high"
+  },
+  {
+    "name": "Flexbox gap",
+    "description": "The gap CSS property in a flexbox layout sets the size of the space between items.",
+    "spec": "https://drafts.csswg.org/css-align-3/#gaps",
+    "status": "high"
+  },
+  {
+    "name": ":focus-visible",
+    "description": "The :focus-visible CSS pseudo-class selects elements that match the :focus pseudo-class and meets the browser's criteria for visually emphasizing focused elements.",
+    "spec": "https://drafts.csswg.org/selectors-4/#the-focus-visible-pseudo",
+    "status": "high"
+  },
+  {
+    "name": "font-display",
+    "description": "The font-display CSS descriptor sets whether to show a substitute font or nothing while a font face loads. The property manages what's known as a flash of unstyled text or flash of invisible text.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-display-desc",
+    "status": "high"
+  },
+  {
+    "name": "@font-face",
+    "description": "The @font-face CSS at-rule creates a custom font-family value. The at-rule's descriptors set the font's name, source, and various display settings.",
+    "spec": "https://drafts.csswg.org/css-fonts-5/",
+    "status": "high"
+  },
+  {
+    "name": "font-family",
+    "description": "The font-family CSS property sets the desired font face for text, along with optional fallback font faces.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-family-prop",
+    "status": "high"
+  },
+  {
+    "name": "System font",
+    "description": "The font-family: system-ui CSS declaration uses the operating system default font for text.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#system-ui-def",
+    "status": "high"
+  },
+  {
+    "name": "font-feature-settings",
+    "description": "The font-feature-settings CSS property sets low-level OpenType feature tags for a font. When possible, use font-variant instead.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-feature-settings-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-kerning",
+    "description": "The font-kerning CSS property sets whether kerning data from a font is used to adjust the space between letters.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-kerning-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-optical-sizing",
+    "description": "The font-optical-sizing CSS property sets whether text rendering is optimized for viewing at different sizes.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-optical-sizing-def",
+    "status": "high"
+  },
+  {
+    "name": "Font shorthand",
+    "description": "The font CSS property shorthand sets multiple font properties, including style, weight, size, and font family.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-size",
+    "description": "The font-size CSS property sets the text height.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-size-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-stretch",
+    "description": "The font-stretch CSS property selects a font face from a font family based on width, either by a keyword such as condensed or a percentage.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-stretch-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-style",
+    "description": "The font-style CSS property sets the text style, with normal, italic, and oblique options.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-style-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-synthesis",
+    "description": "The font-synthesis CSS shorthand property disables all font synthesis except the given kinds. To disable a specific kind of font synthesis, instead use the longhand properties such as font-synthesis-style and font-synthesis-weight.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-synthesis",
+    "status": "high"
+  },
+  {
+    "name": "font-variant",
+    "description": "The font-variant CSS property is a shorthand for font-variant-alternates, font-variant-caps, font-variant-east-asian, font-variant-emoji, font-variant-ligatures, font-variant-numeric, and font-variant-position.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-variant-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-variant-caps",
+    "description": "The font-variant-caps CSS property sets whether text should be displayed in small caps, petite caps, or with capital letters designed for titles.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-variant-caps-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-variant-east-asian",
+    "description": "The font-variant-east-asian CSS property controls glyph substitution and sizing in East Asian text.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-variant-east-asian-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-variant-ligatures",
+    "description": "The font-variant-ligatures CSS property sets how characters can be visually combined for readability or stylistic reasons.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-variant-ligatures-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-variant-numeric",
+    "description": "The font-variant-numeric CSS property sets how numeric characters are displayed. For example, you can align columns of numbers or use zeroes that have a slash.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-variant-numeric-prop",
+    "status": "high"
+  },
+  {
+    "name": "font-variation-settings",
+    "description": "The font-variation-settings CSS property sets an \"axis of variability\" on a variable font, such as weight, optical size, or a custom axis defined by the typeface designer. When possible, use other CSS font properties, such as font-weight: bold. Also known as variable fonts.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-variation-settings-def",
+    "status": "high"
+  },
+  {
+    "name": "font-weight",
+    "description": "The font-weight CSS property controls the thickness of a font. It is set explicitly with the keyword bold or a number, or relative to the inherited thickness with the keywords bolder or lighter.",
+    "spec": "https://drafts.csswg.org/css-fonts-4/#font-weight-prop",
+    "status": "high"
+  },
+  {
+    "name": "<form>",
+    "description": "The <form> element contains interactive controls for submitting information.",
+    "spec": "https://html.spec.whatwg.org/multipage/forms.html#the-form-element",
+    "status": "high"
+  },
+  {
+    "name": "Functions",
+    "description": "Functions are series of statements that can be called and return a value. The function keyword (as in function () { }) and arrow (=>) expression create functions. The JavaScript functions protocol includes default and rest parameters and binding to this.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/ecmascript-language-functions-and-classes.html#sec-ecmascript-language-functions-and-classes",
+      "https://tc39.es/ecma262/multipage/fundamental-objects.html#sec-function-objects"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Generators",
+    "description": "Generator functions (function*) create iterators that return multiple values, one after another, on-demand.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-generator-objects",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-generatorfunction-objects"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Geolocation",
+    "description": "The navigator.gelocation API requests the user's latitude, longitude, heading, and speed.",
+    "spec": "https://w3c.github.io/geolocation/",
+    "status": "high"
+  },
+  {
+    "name": "Grid",
+    "description": "CSS Grid is a two-dimensional layout system, which lays content out in rows and columns.",
+    "spec": "https://drafts.csswg.org/css-grid-3/",
+    "status": "high"
+  },
+  {
+    "name": "<head>",
+    "description": "The <head> element contains machine-readable information (metadata) about the document, such as the title, <script> and <style> elements, and <meta> elements.",
+    "spec": "https://html.spec.whatwg.org/multipage/semantics.html#the-head-element",
+    "status": "high"
+  },
+  {
+    "name": "<header> and <footer>",
+    "description": "The <header> and <footer> HTML elements represent content that precedes and follows the main page content, respectively.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/sections.html#the-header-element",
+      "https://html.spec.whatwg.org/multipage/sections.html#the-footer-element"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "<h1> through <h6>",
+    "description": "The <h1> through <h6> HTML elements represent six levels of section headings, in order of decreasing importance.",
+    "spec": "https://html.spec.whatwg.org/multipage/sections.html#the-h1,-h2,-h3,-h4,-h5,-and-h6-elements",
+    "status": "high"
+  },
+  {
+    "name": "<hgroup>",
+    "description": "The <hgroup> element represents a heading and related content.",
+    "spec": "https://html.spec.whatwg.org/multipage/sections.html#the-hgroup-element",
+    "status": "high"
+  },
+  {
+    "name": "<hr>",
+    "description": "The <hr> element represents a thematic break between paragraphs, often shown as a horizontal rule.",
+    "spec": "https://html.spec.whatwg.org/multipage/grouping-content.html#the-hr-element",
+    "status": "high"
+  },
+  {
+    "name": "HSL",
+    "description": "The hsl() and hsla() CSS functions pick colors using hue, saturation, lightness, and alpha (transparency) channels.",
+    "spec": "https://drafts.csswg.org/css-color-4/#the-hsl-notation",
+    "status": "high"
+  },
+  {
+    "name": "<html>",
+    "description": "The <html> element represents the top-level of an HTML document and is referred to as the root element.",
+    "spec": "https://html.spec.whatwg.org/multipage/semantics.html#the-html-element",
+    "status": "high"
+  },
+  {
+    "name": "HTTP/1.1",
+    "description": "HTTP/1.1 is a network protocol used by browsers and servers. It has been superseded by HTTP/2 and HTTP/3.",
+    "spec": "https://httpwg.org/specs/rfc9112.html",
+    "status": "high"
+  },
+  {
+    "name": "HTTP/2",
+    "description": "The HTTP/2 protocol is a major revision of the HTTP network protocol, providing improved performance and efficiency by using a single TCP connection to send multiple streams of data at once.",
+    "spec": "https://httpwg.org/specs/rfc9113.html",
+    "status": "high"
+  },
+  {
+    "name": "<i>",
+    "description": "The <i> HTML element identifies idiomatic content, styling text as italic by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-i-element",
+    "status": "high"
+  },
+  {
+    "name": "<iframe>",
+    "description": "The <iframe> element embeds another HTML page into the current page.",
+    "spec": "https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-iframe-element",
+    "status": "high"
+  },
+  {
+    "name": "srcdoc",
+    "description": "The srcdoc attribute for the <iframe> HTML element sets a string of HTML to embed in the document. The value of srcdoc overrides loading a document from the src attribute.",
+    "spec": "https://html.spec.whatwg.org/multipage/iframe-embed-object.html#attr-iframe-srcdoc",
+    "status": "high"
+  },
+  {
+    "name": "Image maps",
+    "description": "The <area> and <map> elements define a clickable area on an image.",
+    "spec": "https://html.spec.whatwg.org/multipage/image-maps.html",
+    "status": "high"
+  },
+  {
+    "name": "<img>",
+    "description": "The <img> element adds an image into the document.",
+    "spec": "https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element",
+    "status": "high"
+  },
+  {
+    "name": "@import",
+    "description": "The @import CSS at-rule loads styles from another stylesheet.",
+    "spec": "https://drafts.csswg.org/css-cascade-5/#at-import",
+    "status": "high"
+  },
+  {
+    "name": ":indeterminate",
+    "description": "The :indeterminate CSS pseudo-class selects any form element whose state is indeterminate, such as checkboxes that have been set to an indeterminate state with JavaScript, or radio buttons which are members of a group in which all radio buttons are unchecked.",
+    "spec": [
+      "https://drafts.csswg.org/selectors-4/#indeterminate",
+      "https://html.spec.whatwg.org/multipage/semantics-other.html#selector-indeterminate"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "<ins>",
+    "description": "The <ins> element element represents a range of text that has been inserted into a document, styling text as underlined by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/edits.html#the-ins-element",
+    "status": "high"
+  },
+  {
+    "name": "Interaction media queries",
+    "description": "The pointer, any-pointer, hover, and any-hover CSS media queries set styles based on the presence of pointing devices and their ability to hover over elements. For example, most smartphones match the (hover: none) and (pointer: coarse) media query.",
+    "spec": "https://drafts.csswg.org/mediaqueries-5/#mf-interaction",
+    "status": "high"
+  },
+  {
+    "name": "Intersection observer",
+    "description": "The Intersection Observer API asynchronously observes changes in the intersection of a target element with an ancestor element or with a top-level document's viewport.",
+    "spec": "https://w3c.github.io/IntersectionObserver/",
+    "status": "high"
+  },
+  {
+    "name": "Intl",
+    "description": "The Intl API provides language sensitive string comparison, number formatting, date and time formatting, and more.",
+    "spec": "https://tc39.es/ecma402/#introduction",
+    "status": "high"
+  },
+  {
+    "name": "Intl.DisplayNames",
+    "description": "The Intl.DisplayNames API provides localized names of language, region, script, and currency codes.",
+    "spec": "https://tc39.es/ecma402/#intl-displaynames-objects",
+    "status": "high"
+  },
+  {
+    "name": "Intl.ListFormat",
+    "description": "The Intl.ListFormat API creates a locale-aware formatter that turns iterable objects into localized strings.",
+    "spec": "https://tc39.es/ecma402/#listformat-objects",
+    "status": "high"
+  },
+  {
+    "name": "Intl.Locale",
+    "description": "The Intl.Locale API parses Unicode locale identifiers, with language, region, and script codes, such as zh-Hans-CN or en-GB.",
+    "spec": "https://tc39.es/ecma402/#locale-objects",
+    "status": "high"
+  },
+  {
+    "name": "Intl.PluralRules",
+    "description": "The Intl.PluralRules API creates a locale-aware object that tells you which of the language's pluralization rules apply based on a given number.",
+    "spec": "https://tc39.es/ecma402/#pluralrules-objects",
+    "status": "high"
+  },
+  {
+    "name": "Intl.RelativeTimeFormat",
+    "description": "The Intl.RelativeTimeFormat API creates a locale-aware formatter that turns an object representing a relative time (such as '1 day ago') into a localized string.",
+    "spec": "https://tc39.es/ecma402/#relativetimeformat-objects",
+    "status": "high"
+  },
+  {
+    "name": ":is()",
+    "description": "The :is() CSS functional pseudo-class takes a selector list as its argument, and matches any element that can be selected by one of the selectors in that list.",
+    "spec": "https://drafts.csswg.org/selectors-4/#matches",
+    "status": "high"
+  },
+  {
+    "name": "JavaScript modules",
+    "description": "JavaScript modules allow code to be organized into reusable units. Modules use import to load other modules and export to declare what is available to import from other modules. In HTML, modules are loaded with <script type=\"module\">.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/webappapis.html#javascript-module-script",
+      "https://tc39.es/ecma262/multipage/ecmascript-language-scripts-and-modules.html#sec-modules"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "JSON",
+    "description": "The JSON API provides static methods for parsing values from and converting values to JavaScript Object Notation (JSON), a serialization format for objects, arrays, numbers, strings, Boolean values, and null.",
+    "spec": "https://tc39.es/ecma262/multipage/structured-data.html#sec-json-object",
+    "status": "high"
+  },
+  {
+    "name": "<kbd>",
+    "description": "The <kbd> element represents textual user input, such as keyboard or voice input, styling text in monospaced type by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-kbd-element",
+    "status": "high"
+  },
+  {
+    "name": "<label>",
+    "description": "The <label> HTML element represents a caption for a form field.",
+    "spec": "https://html.spec.whatwg.org/multipage/forms.html#the-label-element",
+    "status": "high"
+  },
+  {
+    "name": "<link>",
+    "description": "The <link> element creates a relationship between the current document and an external resource, such as a stylesheet or favicon.",
+    "spec": "https://html.spec.whatwg.org/multipage/semantics.html#the-link-element",
+    "status": "high"
+  },
+  {
+    "name": "<ol>, <ul>, and <li>",
+    "description": "The <ol>, <ul>, and <li> HTML elements represent ordered and unordered lists.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/grouping-content.html#the-ol-element",
+      "https://html.spec.whatwg.org/multipage/grouping-content.html#the-ul-element",
+      "https://html.spec.whatwg.org/multipage/grouping-content.html#the-li-element"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Logical properties",
+    "description": "CSS logical properties control borders, size, margin, and padding with directions and dimensions relative to the writing mode. For example, in a left to right, top to bottom writing mode, block-end refers to the bottom. Also known as flow relative.",
+    "spec": "https://drafts.csswg.org/css-logical-1/",
+    "status": "high"
+  },
+  {
+    "name": "<main>",
+    "description": "The <main> element represents the dominant content of a document. It is commonly used together with <header> and <footer>.",
+    "spec": "https://html.spec.whatwg.org/multipage/grouping-content.html#the-main-element",
+    "status": "high"
+  },
+  {
+    "name": "Map (initial support)",
+    "description": "Map objects hold key-value pairs and remember the original insertion order of the keys.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map-objects",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map-constructor",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype.clear",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype.delete",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype.entries",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype.foreach",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype.get",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype.has",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype.keys",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype.set",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-get-map.prototype.size",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype.values",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-map.prototype-@@iterator",
+      "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-get-map-@@species"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "<mark>",
+    "description": "The <mark> element represents text which is marked or highlighted for reference or notation purposes.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-mark-element",
+    "status": "high"
+  },
+  {
+    "name": "mask-type",
+    "description": "The mask-type CSS property on an SVG <mask> element sets whether the mask is a luminance or alpha mask.",
+    "spec": "https://drafts.fxtf.org/css-masking-1/#the-mask-type",
+    "status": "high"
+  },
+  {
+    "name": "Media capture",
+    "description": "The navigator.mediaDevices.getUserMedia() API requests access to devices that produce audio or video streams, such as microphones or video cameras.",
+    "spec": "https://w3c.github.io/mediacapture-main/",
+    "status": "high"
+  },
+  {
+    "name": "Media queries",
+    "description": "The @media CSS rule conditionally applies styles based on the output device type, its capabilities, and the user's preferences. Media queries are composed of an optional media type such as screen or print, and one or more mandatory media features, such as prefers-reduced-animations.",
+    "spec": "https://drafts.csswg.org/mediaqueries-5/",
+    "status": "high"
+  },
+  {
+    "name": "<menu>",
+    "description": "The <menu> element represents an unordered list of action items (<li>), such as a toolbar. It is a semantic alternative to the <ul> element.",
+    "spec": "https://html.spec.whatwg.org/multipage/grouping-content.html#menus",
+    "status": "high"
+  },
+  {
+    "name": "<meta>",
+    "description": "The <meta> element represents metadata about the page used by the browser or search engines, including description, keywords, and character sets.",
+    "spec": "https://html.spec.whatwg.org/multipage/semantics.html#meta",
+    "status": "high"
+  },
+  {
+    "name": "min(), max(), and clamp()",
+    "description": "The min() and max() CSS functions return the minimum or maximum of the arguments, while clamp() clamps a value to a given range.",
+    "spec": "https://drafts.csswg.org/css-values-4/#comp-func",
+    "status": "high"
+  },
+  {
+    "name": "Mouse events",
+    "description": "Mouse events, such as click, mousedown, or mousemove, fire when users interact with an input or pointing device such as a mouse, trackpad, or touchscreen.",
+    "spec": "https://w3c.github.io/uievents/#events-mouse-types",
+    "status": "high"
+  },
+  {
+    "name": "Named colors",
+    "description": "Some CSS color values can be referenced by name, such as red or limegreen. They stand in for specific RGB color values.",
+    "spec": "https://drafts.csswg.org/css-color-4/#named-colors",
+    "status": "high"
+  },
+  {
+    "name": "<nav>",
+    "description": "The <nav> element represents a section of a page whose purpose is to provide navigation links, either within the current document or to other documents.",
+    "spec": "https://html.spec.whatwg.org/multipage/sections.html#the-nav-element",
+    "status": "high"
+  },
+  {
+    "name": ":nth-child() (initial support)",
+    "description": "The :nth-child() and :nth-last-child() CSS functional pseudo-classes match elements by the relative position of elements (first, second, third, fourth, and so on), counted from the first or last sibling.",
+    "spec": [
+      "https://drafts.csswg.org/selectors-3/#nth-child-pseudo",
+      "https://drafts.csswg.org/selectors-3/#nth-last-child-pseudo"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Math and numbers",
+    "description": "The number type (and Number object) represents floating-point numbers, such as 42 or -4.201, while the Math API contains mathematical functions and constants. JavaScript can also represent boundless negative and positive values as Infinity or not-a-number as NaN (as in 0 * Infinity).",
+    "spec": "https://tc39.es/ecma262/multipage/numbers-and-dates.html#sec-number-objects",
+    "status": "high"
+  },
+  {
+    "name": "<object>",
+    "description": "The <object> element represents an external resource such as a PDF or SVG document. It was historically used for plugins such as Shockwave Flash.",
+    "spec": "https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-object-element",
+    "status": "high"
+  },
+  {
+    "name": "OfflineAudioContext",
+    "description": "The OfflineAudioContext API represents an audio processing graph that writes to an AudioBuffer instead of an output device.",
+    "spec": "https://webaudio.github.io/web-audio-api/#OfflineAudioContext",
+    "status": "high"
+  },
+  {
+    "name": "opacity",
+    "description": "The opacity CSS property sets the transparency of an element.",
+    "spec": "https://drafts.csswg.org/css-color-3/#transparency",
+    "status": "high"
+  },
+  {
+    "name": "Opacity (SVG)",
+    "description": "The fill-opacity, and stroke-opacity SVG attributes and CSS properties control the transparency of a stroke or fill of an SVG element.",
+    "spec": "https://svgwg.org/svg2-draft/render.html#ObjectAndGroupOpacityProperties",
+    "status": "high"
+  },
+  {
+    "name": "<output>",
+    "description": "The <output> element represents the result of a calculation, user action, or form entry.",
+    "spec": "https://html.spec.whatwg.org/multipage/form-elements.html#the-output-element",
+    "status": "high"
+  },
+  {
+    "name": "<p>",
+    "description": "The <p> element represents a paragraph of text.",
+    "spec": "https://html.spec.whatwg.org/multipage/grouping-content.html#the-p-element",
+    "status": "high"
+  },
+  {
+    "name": "<picture>",
+    "description": "The <picture> element is used for art direction in responsive images, where a different image is displayed based on the <source> element.",
+    "spec": "https://html.spec.whatwg.org/multipage/embedded-content.html#the-picture-element",
+    "status": "high"
+  },
+  {
+    "name": "<pre>",
+    "description": "The <pre> element represents a block element of preformatted text that is presented exactly as written, including all white space.",
+    "spec": "https://html.spec.whatwg.org/multipage/grouping-content.html#the-pre-element",
+    "status": "high"
+  },
+  {
+    "name": "prefers-color-scheme media query",
+    "description": "The prefers-color-scheme CSS media query sets styles based on the requested color scheme, light or dark.",
+    "spec": "https://drafts.csswg.org/mediaqueries-5/#prefers-color-scheme",
+    "status": "high"
+  },
+  {
+    "name": "prefers-reduced-motion media query",
+    "description": "The prefers-reduced-motion CSS media query sets styles based on whether the user prefers to minimize the amount of non-essential animations on the device, such as scrolling, panning, zooming, and strobing.",
+    "spec": "https://drafts.csswg.org/mediaqueries-5/#prefers-reduced-motion",
+    "status": "high"
+  },
+  {
+    "name": "Print events",
+    "description": "An alternative to @media print queries, the beforeprint and afterprint events allow you to change the page for printing and and restore the page after printing.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/indices.html#event-afterprint",
+      "https://html.spec.whatwg.org/multipage/indices.html#event-beforeprint"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "<progress>",
+    "description": "The <progress> element displays an indicator showing the completion progress of a task, typically displayed as a progress bar.",
+    "spec": "https://html.spec.whatwg.org/multipage/form-elements.html#the-progress-element",
+    "status": "high"
+  },
+  {
+    "name": "Promise (initial support)",
+    "description": "A promise represents an asynchronous operation which eventually succeeds or fails.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise-objects",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-get-promise-@@species",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise-constructor",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.all",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.prototype.catch",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.race",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.reject",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.resolve",
+      "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.prototype.then"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Promise.allSettled()",
+    "description": "The Promise.allSettled() static method waits for an array of promises to settle (resolve or reject).",
+    "spec": "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.allsettled",
+    "status": "high"
+  },
+  {
+    "name": "Promise.any()",
+    "description": "The Promise.any() static method returns a promise that fulfills as soon as the first of an iterable of promises fulfills, with that promise's value. Otherwise, it rejects with an AggregateError when all of the promises have rejected.",
+    "spec": "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.any",
+    "status": "high"
+  },
+  {
+    "name": "Promise finally()",
+    "description": "The promise finally() method executes a function when the promise settles (resolves or rejects).",
+    "spec": "https://tc39.es/ecma262/multipage/control-abstraction-objects.html#sec-promise.prototype.finally",
+    "status": "high"
+  },
+  {
+    "name": "Proxy and Reflect",
+    "description": "The Proxy and Reflect JavaScript built-ins intercept and define custom behavior for fundamental language operations (such as property lookup, assignment, enumeration, or function invocation).",
+    "spec": "https://tc39.es/ecma262/multipage/reflection.html#sec-reflection",
+    "status": "high"
+  },
+  {
+    "name": "<q>",
+    "description": "The <q> element represents a short inline quotation.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-q-element",
+    "status": "high"
+  },
+  {
+    "name": ":read-only and :read-write",
+    "description": "The :read-only and :read-write CSS pseudo-classes match elements that are read-only or read-write, respectively. For example, :read-only matches <input> and <textarea> elements with the readonly attribute.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/semantics-other.html#selector-read-only",
+      "https://drafts.csswg.org/selectors-4/#rw-pseudos"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Referrer policy",
+    "description": "The Referrer-Policy HTTP header and referrerpolicy HTML attributes control whether requests have the Referer header and what information the header contains.",
+    "spec": "https://w3c.github.io/webappsec-referrer-policy/",
+    "status": "high"
+  },
+  {
+    "name": "Regular expressions",
+    "description": "The RegExp object represents a regular expression, a notation for matching text patterns.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-regexp-regular-expression-objects",
+    "status": "high"
+  },
+  {
+    "name": "requestAnimationFrame()",
+    "description": "The requestAnimationFrame() method schedules a function that runs before the next repaint. You can use it to animate content with JavaScript.",
+    "spec": "https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#animation-frames",
+    "status": "high"
+  },
+  {
+    "name": "Resource timing (initial support)",
+    "description": "PerformanceResourceTiming entries report when network events happen while loading a resource, such as when connections start and end. You can use this information to measure loading times.",
+    "spec": "https://w3c.github.io/resource-timing/",
+    "status": "high"
+  },
+  {
+    "name": "RGB",
+    "description": "The rgb(), rgba(), and hexadecimal (as in #004488ff`) notations pick colors using red, green, blue, and alpha (transparency) channels.",
+    "spec": "https://drafts.csswg.org/css-color-4/#rgb-functions",
+    "status": "high"
+  },
+  {
+    "name": "<ruby>",
+    "description": "The <ruby> element produces small annotations that are rendered with its base text.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-rp-element",
+      "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-rt-element",
+      "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-ruby-element"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "<s>",
+    "description": "The <s> HTML element indicates text that is no longer relevant or accurate, styling text as strikethrough by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-s-element",
+    "status": "high"
+  },
+  {
+    "name": "Safe area inset environment variables",
+    "description": "The safe-area-inset- CSS environment variables represent a rectangle that cannot cut off content within a non-rectangular screen. For example, top:\\ env(safe-area-inset-top); positions the top of an element below the notch on an iPhone.",
+    "spec": "https://drafts.csswg.org/css-env-1/#safe-area-insets",
+    "status": "high"
+  },
+  {
+    "name": "<samp>",
+    "description": "The <small> element represents side-comments and small print, like copyright and legal text, styling text in a reduced font size by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-samp-element",
+    "status": "high"
+  },
+  {
+    "name": "<script> and <noscript>",
+    "description": "The <script> element contains or loads data or executable code. This is typically used to load JavaScript code. The <noscript> element represents alternative content to show when scripting is not allowed.",
+    "spec": "https://html.spec.whatwg.org/multipage/scripting.html#script",
+    "status": "high"
+  },
+  {
+    "name": "scrollIntoView()",
+    "description": "The scrollIntoView() method scrolls an element's ancestor containers such that the element is visible to the user.",
+    "spec": "https://drafts.csswg.org/cssom-view-1/#dom-element-scrollintoview",
+    "status": "high"
+  },
+  {
+    "name": "Scroll snap",
+    "description": "CSS scroll snap controls the panning and scrolling behavior within a scroll container.",
+    "spec": "https://drafts.csswg.org/css-scroll-snap-1/",
+    "status": "high"
+  },
+  {
+    "name": "<input type=\"search\">",
+    "description": "The <input> HTML element with the type=\"search\" attribute represents a text field for search queries, which might be styled differently by the browser.",
+    "spec": "https://html.spec.whatwg.org/multipage/input.html#text-(type=text)-state-and-search-state-(type=search)",
+    "status": "high"
+  },
+  {
+    "name": "<section>",
+    "description": "The <section> element is a generic standalone section of a document, which doesn't have a more specific semantic element to represent it.",
+    "spec": "https://html.spec.whatwg.org/multipage/sections.html#the-section-element",
+    "status": "high"
+  },
+  {
+    "name": "<select>",
+    "description": "The <select> element provides a menu of options for a user to pick from, typically rendered as a dropdown list.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/form-elements.html#the-optgroup-element",
+      "https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element",
+      "https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Set (initial support)",
+    "description": "Set objects store unique values of any type.",
+    "spec": "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-set-objects",
+    "status": "high"
+  },
+  {
+    "name": "Shadow DOM",
+    "description": "Shadow DOM allows you to attach encapsulated \"shadow\" DOM trees to elements. A shadow DOM tree is a separate component, isolated from the scripts and styles in other parts of the document. This is a part of Web Components.",
+    "spec": "https://dom.spec.whatwg.org/#shadow-trees",
+    "status": "high"
+  },
+  {
+    "name": "shape-outside",
+    "description": "The shape-outside CSS property, along with shape-margin and shape-image-threshold, sets the shape around which adjacent content will wrap.",
+    "spec": "https://drafts.csswg.org/css-shapes-1/#declaring-shapes",
+    "status": "high"
+  },
+  {
+    "name": "shapes",
+    "description": "The circle(), ellipse(), inset(), polygon(), rect(), and xywh() CSS shape functions create shapes for use with clip-path and shape-outside.",
+    "spec": "https://drafts.csswg.org/css-shapes-1/#basic-shape-functions",
+    "status": "high"
+  },
+  {
+    "name": "SharedArrayBuffer and Atomics",
+    "description": "The SharedArrayBuffer object represents bytes shared between multiple workers and the main thread. The Atomics object safely accesses SharedArrayBuffer data to make sure predictable values are read and written and that operations are not interrupted.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/structured-data.html#sec-sharedarraybuffer-objects",
+      "https://tc39.es/ecma262/multipage/structured-data.html#sec-atomics-object"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "<slot>",
+    "description": "The <slot> HTML element is a placeholder inside a web component where consumers of the component can insert their own markup.",
+    "spec": "https://html.spec.whatwg.org/multipage/scripting.html#the-slot-element",
+    "status": "high"
+  },
+  {
+    "name": "<small>",
+    "description": "The <small> element represents side-comments and small print, like copyright and legal text, independent of its styled presentation. Styled in a reduced font size by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-small-element",
+    "status": "high"
+  },
+  {
+    "name": "<source>",
+    "description": "The <source> element sets a media resource for the <picture>, <video>, and <audio> elements.",
+    "spec": "https://html.spec.whatwg.org/multipage/embedded-content.html#the-picture-element",
+    "status": "high"
+  },
+  {
+    "name": "<span>",
+    "description": "The <span> HTML element is the generic inline container for content.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-span-element",
+    "status": "high"
+  },
+  {
+    "name": "Speech synthesis",
+    "description": "The SpeechSynthesis API converts text to speech with artificial voices.",
+    "spec": "https://wicg.github.io/speech-api/#tts-section",
+    "status": "high"
+  },
+  {
+    "name": "Stable array sort",
+    "description": "Stable array sort() function",
+    "spec": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.sort",
+    "status": "high"
+  },
+  {
+    "name": "Sticky positioning",
+    "description": "The position: sticky CSS declaration positions an element in the normal flow until it crosses a specified threshold, at which points it becomes fixed (stuck) at that position.",
+    "spec": "https://drafts.csswg.org/css-position-3/#stickypos-insets",
+    "status": "high"
+  },
+  {
+    "name": "String at()",
+    "description": "The at() method of strings returns the character (one UTF-16 code unit) at an index, including negative indices for getting the character relative to the end of the string. Also known as the relative indexing method.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String codePointAt() and fromCodePoint()",
+    "description": "The codePointAt() method returns the numeric value of the UTF-16 code point at an index of the string. The fromCodePoint() method returns a string created from one or more code points.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String includes()",
+    "description": "The includes() method of strings returns whether a search string appears within the string.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String matchAll()",
+    "description": "The matchAll() method of strings matches a string against a regular expression and returns an iterator of all results, including capturing groups.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String normalize()",
+    "description": "The normalize() method of strings returns a Unicode normal form of a string as a new string. More than one code point sequence can represent the same characters. You can use the normalize() method to find canonically or compatibly equivalent strings.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String padStart() and padEnd()",
+    "description": "The padStart() and padEnd() methods of strings return a string lengthened to a minimum number of characters by adding characters to the start or end of the string.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String raw()",
+    "description": "The String.raw() static method interpolates template literal substitutions, but ignores escape sequences. It is the tag function for template literals.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String repeat()",
+    "description": "The repeat() method of strings returns the original string repeated a number of times.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String replaceAll()",
+    "description": "The replaceAll() method of strings returns a new string where all matches of a pattern (a string or regular expression) have been substituted with a replacement string.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String startsWith() and endsWith()",
+    "description": "The startsWith() and endsWith() methods of strings returns whether a search string appears at the beginning or end of the provided string.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String trimStart() and trimEnd()",
+    "description": "The trimStart() and trimEnd() methods of strings return a new string with whitespace removed from the beginning or end of the string.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "String (initial support)",
+    "description": "The string type (and String object) represents a sequence of characters.",
+    "spec": "https://tc39.es/ecma262/multipage/text-processing.html#sec-string-objects",
+    "status": "high"
+  },
+  {
+    "name": "<strong>",
+    "description": "The <strong> HTML element brings attention to the content, styling text as bold by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-strong-element",
+    "status": "high"
+  },
+  {
+    "name": "structuredClone()",
+    "description": "The structuredClone() global method creates a deep copy of an object. Values that cannot be cloned can instead be transferred, making the original value no longer usable.",
+    "spec": "https://html.spec.whatwg.org/multipage/structured-data.html#structured-cloning",
+    "status": "high"
+  },
+  {
+    "name": "<style>",
+    "description": "The <style> element embeds an inline CSS stylesheet in a document.",
+    "spec": "https://html.spec.whatwg.org/multipage/semantics.html#the-style-element",
+    "status": "high"
+  },
+  {
+    "name": "<sub> and <sup>",
+    "description": "The <sub> and <sup> elements sets inline text to be displayed as subscript or superscript for solely typographical reasons.",
+    "spec": [
+      "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-sub-element",
+      "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-sup-element"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "@supports",
+    "description": "The @supports at-rule applies styles based on a browser's support for CSS features, such as a CSS property and value. Also known as feature queries.",
+    "spec": "https://drafts.csswg.org/css-conditional-3/#at-supports",
+    "status": "high"
+  },
+  {
+    "name": "System colors",
+    "description": "The system color CSS keywords, such as ButtonBorder or LinkText, allow you to match default colors from the user agent.",
+    "spec": "https://drafts.csswg.org/css-color-4/#css-system-colors",
+    "status": "high"
+  },
+  {
+    "name": "tab-size",
+    "description": "The tab-size CSS property sets the width of the tab character.",
+    "spec": "https://drafts.csswg.org/css-text-4/#tab-size-property",
+    "status": "high"
+  },
+  {
+    "name": "tabindex",
+    "description": "The tabindex HTML attribute make an element focusable, and sets the element's relative ordering for sequential focus navigation.",
+    "spec": "https://html.spec.whatwg.org/multipage/interaction.html#attr-tabindex",
+    "status": "high"
+  },
+  {
+    "name": "Tables",
+    "description": "The <table> HTML element, with several related elements, represents tabular data in rows and columns of cells.",
+    "spec": "https://html.spec.whatwg.org/multipage/tables.html",
+    "status": "high"
+  },
+  {
+    "name": "<template>",
+    "description": "The <template> HTML element holds HTML fragments which you can clone and insert into the document using JavaScript.",
+    "spec": "https://html.spec.whatwg.org/multipage/scripting.html#the-template-element",
+    "status": "high"
+  },
+  {
+    "name": "text-indent",
+    "description": "The text-indent CSS property sets the size of the empty space (indentation) at the beginning of lines in a text.",
+    "spec": "https://drafts.csswg.org/css-text-3/#text-indent-property",
+    "status": "high"
+  },
+  {
+    "name": "Text tracks",
+    "description": "The <track> element is used as a child of the media elements that lets you specify a timed text track to be displayed in parallel with the media element.",
+    "spec": "https://html.spec.whatwg.org/multipage/media.html#timed-text-tracks",
+    "status": "high"
+  },
+  {
+    "name": "<textarea>",
+    "description": "The <textarea> element represents an editing control that allows users to enter multi-line, free-form, plain text.",
+    "spec": "https://html.spec.whatwg.org/multipage/form-elements.html#the-textarea-element",
+    "status": "high"
+  },
+  {
+    "name": "<time>",
+    "description": "The <time> HTML element represents a time, such as a calendar date, clock time, or duration. It may include the datetime attribute to translate dates into machine-readable format.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-time-element",
+    "status": "high"
+  },
+  {
+    "name": "<title>",
+    "description": "The <title> element sets the title of the document and exposes it to users via the UI of the browser or app they're using and through assistive technology.",
+    "spec": "https://html.spec.whatwg.org/multipage/semantics.html#the-title-element",
+    "status": "high"
+  },
+  {
+    "name": "2D transforms",
+    "description": "The transform CSS property and its 2D transform functions allow rotating, scaling, skewing, and translating an element. Arbitrary 2D transforms are also possible using a transformation matrix.",
+    "spec": "https://drafts.csswg.org/css-transforms-1/",
+    "status": "high"
+  },
+  {
+    "name": "3D transforms",
+    "description": "The transform CSS property and its 3D transform functions allow rotations and other transforms in three dimensions, including perspective transforms.",
+    "spec": "https://drafts.csswg.org/css-transforms-2/",
+    "status": "high"
+  },
+  {
+    "name": "Typed array iteration methods",
+    "description": "Typed array iteration methods",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.every",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.filter",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.foreach",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.indexof",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.lastindexof",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.map",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.reduce",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.reduceright",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.some"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Typed array iterators",
+    "description": "Typed arrays are iterable with the for…of statement and enumerable with the methods entries(), keys(), and values().",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype-@@iterator",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.entries",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.keys",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.values"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Typed arrays (initial support)",
+    "description": "Typed arrays are ordered lists of JavaScript values, where all values are of the same numerical type, such as 8-bit integers or 32-bit floating point numbers.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#table-49",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-typedarray-constructors",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-typedarray-objects",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-typedarray.bytes_per_element",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-get-%25typedarray%25.prototype.buffer",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-get-%25typedarray%25.prototype.bytelength",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-get-%25typedarray%25.prototype.byteoffset",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.join",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-get-%25typedarray%25.prototype.length",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-properties-of-the-typedarray-constructors",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.reverse",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.set",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.slice",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.sort",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.subarray",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.tolocalestring",
+      "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%25typedarray%25.prototype.tostring"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "<u>",
+    "description": "The <u> HTML element makes non-textual annotations, styling text as underlined by default.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-u-element",
+    "status": "high"
+  },
+  {
+    "name": "<var>",
+    "description": "The <var> element represents the name of a variable in a mathematical expression or a programming context.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-var-element",
+    "status": "high"
+  },
+  {
+    "name": "<video>",
+    "description": "The <video> element plays videos or movies, optionally with controls provided by the browser.",
+    "spec": "https://html.spec.whatwg.org/multipage/media.html#video",
+    "status": "high"
+  },
+  {
+    "name": "Viewport units",
+    "description": "The vw, vh, vmin, and vmax CSS viewport units are relative to the size of the viewport, and are used to size elements in relation to the viewport's dimensions.",
+    "spec": "https://drafts.csswg.org/css-values-4/#viewport-relative-lengths",
+    "status": "high"
+  },
+  {
+    "name": "Visual viewport API",
+    "description": "The visualViewport API provides a way to query and modify the user-visible viewport of a web page.",
+    "spec": "https://drafts.csswg.org/cssom-view-1/#visualViewport",
+    "status": "high"
+  },
+  {
+    "name": "<wbr>",
+    "description": "The <wbr> HTML element represents a word break opportunity, to explicitly mark a place within a word where a line might be broken.",
+    "spec": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-wbr-element",
+    "status": "high"
+  },
+  {
+    "name": "Weak references",
+    "description": "The WeakRef and FinalizationRegistry objects hold references to garbage-collectable objects without creating strong references that prevent their garbage collection.",
+    "spec": [
+      "https://tc39.es/ecma262/multipage/managing-memory.html#sec-managing-memory"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "WeakMap",
+    "description": "A WeakMap object holds key-value pairs that do not create strong references to its keys, such that value data can be associated with a key without preventing garbage collection of the key.",
+    "spec": "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-weakmap-objects",
+    "status": "high"
+  },
+  {
+    "name": "WeakSet",
+    "description": "A WeakSet object stores unique values of any type without creating strong references to the values, such that membership in the set does not prevent garbage collection of the value.",
+    "spec": "https://tc39.es/ecma262/multipage/keyed-collections.html#sec-weakset-objects",
+    "status": "high"
+  },
+  {
+    "name": "Web animations",
+    "description": "The web animations API allows you to animate and synchronize the animations of DOM elements.",
+    "spec": "https://drafts.csswg.org/web-animations-1/",
+    "status": "high"
+  },
+  {
+    "name": "Web Audio",
+    "description": "The Web Audio API creates graphs of audio nodes that handle sound inputs, synthesize sounds, apply effects, create visualizations, and output to audio devices.",
+    "spec": "https://webaudio.github.io/web-audio-api/",
+    "status": "high"
+  },
+  {
+    "name": "Web Cryptography",
+    "description": "The Web Cryptography API performs low-level cryptographic operations, such as encryption, decryption, and signature verification. Also known as the Web Crypto API.",
+    "spec": [
+      "https://w3c.github.io/webcrypto/",
+      "https://wicg.github.io/webcrypto-secure-curves/"
+    ],
+    "status": "high"
+  },
+  {
+    "name": "Locks",
+    "description": "The navigator.locks API coordinates work with shared resources through mutually exclusive ownership of a resource's name. Also known as web locks.",
+    "spec": "https://w3c.github.io/web-locks/",
+    "status": "high"
+  },
+  {
+    "name": "Web authentication",
+    "description": "The web authentication API allows you to create public key-based credentials and use them for authentication, such as when signing in. Also known as WebAuthn.",
+    "spec": "https://w3c.github.io/webauthn/",
+    "status": "high"
+  },
+  {
+    "name": "WebGL",
+    "description": "The WebGLRenderingContext API is the \"webgl\" rendering context for the <canvas> element. It represents a space for drawing two- and three-dimensional graphics and animations.",
+    "spec": "https://registry.khronos.org/webgl/specs/latest/1.0/",
+    "status": "high"
+  },
+  {
+    "name": "WebGL2",
+    "description": "The WebGL2RenderingContext API is the \"webgl2\" rendering context for the <canvas> element. It represents a space for drawing two- and three-dimensional graphics and animations. It corresponds to OpenGL ES 3.0.",
+    "spec": "https://registry.khronos.org/webgl/specs/latest/2.0/",
+    "status": "high"
+  },
+  {
+    "name": "WebP",
+    "description": "The WebP image format is a raster graphics file format that supports animation, alpha transparency, and lossy as well as lossless compression.",
+    "spec": "https://www.ietf.org/archive/id/draft-zern-webp-15.html",
+    "status": "high"
+  },
+  {
+    "name": "WebRTC",
+    "description": "The WebRTC API establishes real-time communication channels directly between browsers. It is commonly used in video conferencing applications.",
+    "spec": "https://w3c.github.io/webrtc-pc/",
+    "status": "high"
+  },
+  {
+    "name": "WebSockets",
+    "description": "The WebSocket API opens a two-way communication channel between the user's browser and a server.",
+    "spec": "https://websockets.spec.whatwg.org/",
+    "status": "high"
+  },
+  {
+    "name": "WebVTT",
+    "description": "WebVTT is a captions and subtitles format. WebVTT files are loaded using the <track> element, and the VTTCue API can be used to create or update cues dynamically.",
+    "spec": "https://w3c.github.io/webvtt/",
+    "status": "high"
+  },
+  {
+    "name": ":where()",
+    "description": "The :where() CSS functional pseudo-class takes a selector list as its argument, and matches any element that can be selected by one of the selectors in that list. It is functionally equivalent to the selectors in the list, but doesn't affect the CSS rule specificity.",
+    "spec": "https://drafts.csswg.org/selectors-4/#zero-matches",
+    "status": "high"
+  },
+  {
+    "name": "white-space",
+    "description": "The white-space CSS property sets how white space is collapsed and how lines wrap. It is a shorthand for white-space-collapse and text-wrap-mode.",
+    "spec": "https://drafts.csswg.org/css-text-4/#white-space-property",
+    "status": "high"
+  },
+  {
+    "name": "will-change",
+    "description": "The will-change CSS property gives hints to the browser about expected changes to an element's scroll position, contents, or style. These hints allow browsers to optimize for upcoming style changes.",
+    "spec": "https://drafts.csswg.org/css-will-change-1/",
+    "status": "high"
+  },
+  {
+    "name": "XMLHttpRequest",
+    "description": "The XMLHttpRequest API makes HTTP requests. It's the predecessor to fetch(). Also known as XHR.",
+    "spec": "https://xhr.spec.whatwg.org/",
+    "status": "high"
+  },
+  {
+    "name": "XMLSerializer",
+    "description": "The XMLSerializer API provides the serializeToString() method to construct an XML string representing a DOM tree.",
+    "spec": "https://w3c.github.io/DOM-Parsing/#the-xmlserializer-interface",
+    "status": "high"
+  },
+  {
+    "name": "z-index",
+    "description": "The z-index CSS property orders overlapping elements, with higher values appearing in front of or on top of lower values.",
+    "spec": "https://drafts.csswg.org/css2/#z-index",
+    "status": "high"
+  }
+]
